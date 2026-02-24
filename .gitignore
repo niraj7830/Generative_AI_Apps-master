@@ -1,0 +1,17 @@
+
+
+# Project structure - ignore everything except 9-Excel_ai
+
+4.1-RAG_Q_A_Conversation/
+5_Search_Engine/
+6-Chat SQL/
+7-Text Summarization/
+8-MathsGPT/
+EduAid_chatbot/
+Que_ans_Chatbot/
+Rag_doc_qA_with_groq/
+practice/
+Rag_steps.txt
+
+# Keep only 9-Excel_ai tracked
+9-Excel_ai/
